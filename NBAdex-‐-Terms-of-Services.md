@@ -30,6 +30,7 @@ We expect players to act responsibly and contribute to the integrity of the game
 ---
 
 4. Farming & Automated Behavior
+
 Creating servers and adding 10 bots/inactive accounts solely to catch NBAdex or any form of “farming”, whether automated or manual, that is intended to artificially increase progress or obtain rewards at a rate beyond normal gameplay, is strictly prohibited.
 Such actions compromise the fairness of NBAdex and undermine the experience for legitimate players.
 Users found engaging in farming behavior will face consequences appropriate to the severity of the offense.
